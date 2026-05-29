@@ -68,7 +68,7 @@ pats = {re_meta: add_default,
         re_vers: add_version,
         re_doc: add_doc}
 here = os.path.abspath(os.path.dirname(__file__))
-meta_fh = open(os.path.join(here, 'billiard/__init__.py'))
+meta_fh = open(os.path.join(here, 'billiard_hiver/__init__.py'))
 try:
     meta = {}
     for line in meta_fh:
@@ -171,7 +171,7 @@ def run_setup(with_extensions=True):
     if with_extensions:
         extensions = [
             setuptools.Extension(
-                '_billiard',
+                '_billiard_hiver',
                 sources=multiprocessing_srcs,
                 define_macros=macros.items(),
                 libraries=libraries,
@@ -192,7 +192,7 @@ def run_setup(with_extensions=True):
             )
     packages = setuptools.find_packages(exclude=['ez_setup', 't', 't.*'])
     setuptools.setup(
-        name='billiard',
+        name='billiard-hiver',
         version=meta['VERSION'],
         description=meta['doc'],
         long_description=long_description,

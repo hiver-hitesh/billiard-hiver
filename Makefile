@@ -1,4 +1,4 @@
-PROJ=billiard
+PROJ=billiard_hiver
 PYTHON=python
 GIT=git
 TOX=tox

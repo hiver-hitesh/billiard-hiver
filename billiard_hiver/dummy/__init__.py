@@ -46,7 +46,7 @@ from threading import Event
 
 from queue import Queue
 
-from billiard.connection import Pipe
+from billiard_hiver.connection import Pipe
 
 __all__ = [
     'Process', 'current_process', 'active_children', 'freeze_support',
@@ -159,7 +159,7 @@ def shutdown():
 
 
 def Pool(processes=None, initializer=None, initargs=()):
-    from billiard.pool import ThreadPool
+    from billiard_hiver.pool import ThreadPool
     return ThreadPool(processes, initializer, initargs)
 
 

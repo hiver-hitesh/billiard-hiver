@@ -95,7 +95,7 @@ class ForkServer:
             if self._forkserver_alive_fd is not None:
                 return
 
-            cmd = ('from billiard.forkserver import main; ' +
+            cmd = ('from billiard_hiver.forkserver import main; ' +
                    'main(%d, %d, %r, **%r)')
 
             if self._preload_modules:

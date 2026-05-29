@@ -8,7 +8,7 @@ if sys.platform.startswith("java"):
     _billiard = None
 else:
     try:
-        import _billiard                                # noqa
+        import _billiard_hiver as _billiard             # noqa  (renamed C ext, avoids clash with real billiard)
     except ImportError:
         import _multiprocessing as _billiard            # noqa
         supports_exec = False
@@ -21,7 +21,7 @@ def ensure_multiprocessing():
 
 def ensure_SemLock():
     try:
-        from _billiard import SemLock                   # noqa
+        from _billiard_hiver import SemLock             # noqa  (renamed C ext)
     except ImportError:
         try:
             from _multiprocessing import SemLock        # noqa

@@ -5,6 +5,6 @@ default_context:
     github_username:           'celery'
     project_name:              'Billiard'
     project_short_description: 'Python multiprocessing fork with improvements and bugfixes'
-    project_slug:              'billiard'
+    project_slug:              'billiard_hiver'
     version:                   '1.0.0'
     year:                      '2009-2016'

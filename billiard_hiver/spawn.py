@@ -141,7 +141,7 @@ def get_command_line(**kwds):
         return ([sys.executable, '--billiard-fork'] +
                 ['%s=%r' % item for item in kwds.items()])
     else:
-        prog = 'from billiard.spawn import spawn_main; spawn_main(%s)'
+        prog = 'from billiard_hiver.spawn import spawn_main; spawn_main(%s)'
         prog %= ', '.join('%s=%r' % item for item in kwds.items())
         opts = util._args_from_interpreter_flags()
         return [_python_exe] + opts + ['-c', prog, '--billiard-fork']
